@@ -1,0 +1,32 @@
+.array-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 320px;
+  margin-top: 20px;
+  gap: 5px;
+}
+
+.array-bar {
+  width: 10px;
+  background-color: #61dafb;
+  border-radius: 2px;
+  transition: height 0.3s ease;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.generate-btn, .sort-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #282c34;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
